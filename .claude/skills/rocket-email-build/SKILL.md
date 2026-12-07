@@ -84,7 +84,7 @@ Never export, crop or generate images. For every image slot:
    user knows what to supply:
    `https://placehold.co/1504x518/E9E9E9/707070.png?text=EM1+hero+desktop+752x259`
    (icons: `https://placehold.co/80x80/F0EED9/707070.png?text=headset`).
-   List every placeholder in the file's header comment.
+   List every placeholder in the PR description and in your reply.
 
 When the user later sends hosted URLs ("EMI 2 images: 1. hero desktop - ..."), run
 `scripts/check_images.py <url> ...` first: confirm each file is exactly 2x its slot and that icon
@@ -106,13 +106,13 @@ iframe because headless Chrome won't size a window below ~500px) to a scratch fo
 the paths. Pass a width as the second argument to test narrow phones (e.g. 320) when text might
 wrap. Fallback fonts are Arial, so line breaks can differ slightly from Figma; that's expected.
 
-## 6. Document the file
+## 6. No header comment - document in the PR
 
-Every file opens with a comment block in the style of its siblings: series and email name,
-Figma file key + section/frame node ids, SL and PH, the measurements carried over (type sizes,
-gaps, paddings, image sizes per viewport), a **"Deliberate deviations, flagged in the PR"** list,
-and an **IMAGES** note listing what's hosted and what's still a placeholder. Keep it current
-whenever you change the file - reviewers read it.
+Don't put a descriptive comment block at the top of the HTML (the team strips them; the
+Pre-Application Affiliate emails have none). Only the functional conditional comments
+(`<!--[if mso]>` etc.) belong in the file. Everything a reviewer needs - Figma file key and node
+ids, SL and PH, deviations from Figma, which images are still placeholders - goes in the PR
+description and in your report back to the user.
 
 ## 7. Ship: one branch and one PR per email
 
