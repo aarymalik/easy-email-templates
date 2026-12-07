@@ -1,0 +1,403 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<title>{FirstName}, let&rsquo;s get you the money you need</title>
+
+<!--
+  Pre-Application Affiliate - Email 2 "Your next goal is within reach".
+  Built from Figma file HlEyD55fClAs69fonN2JGq, page Handoff, section EM2 (node 2061:1395)
+  (desktop frame 2061:1162 / mobile frame 2061:1101).
+    SL: {FirstName}, let's get you the money you need
+    PH: See why Rocket Loans is rated 4.9/5 on Trustpilot.
+
+  Figma measurements carried over:
+    - header: 24px gutters, "View online" Medium, rgba(0,0,0,.08) border (#EBEBEB);
+      mobile uses the stacked 102x32 logo
+    - hero 56/62 desktop, two lines with a forced break after "within" (as in Figma) ->
+      32/35 mobile, natural wrap; subtitle 24/26 Medium -> 20/22 (10px under the
+      headline on mobile). Desktop puts the subtitle and the 221x51 red "Continue my
+      application" on ONE row; mobile stacks: copy, 24, full-width button, 24, image
+    - hero image 752x321 radius 8 desktop (32px under the subtitle) / 302x200 radius 12
+      mobile
+    - body 16/24; 24px between every block
+    - list card #F7F7F7 radius 8, padding 32/40 desktop -> 32 mobile, heading 24 Medium,
+      32px (desktop) / 24px (mobile) to the list, rows 16px apart
+    - desktop only: a 1px #E9E9E9 divider between the list card and the review
+    - Trustpilot review on white, padding 16/40 desktop -> 16/32 mobile: quote 16 Regular,
+      author 16 Medium 8px below, then the one-line widget 16px below (stars 101x19
+      desktop / 86x16 mobile, "4.9", star, "Trustpilot")
+    - red CTA, radius 12: desktop 32/40 padding, 28/31 title with the check line 8px under
+      it, outlined white 221x51 button on the right; mobile 20/32 padding, title, 20, full-
+      width button, 12, check line centred
+    - footer #F7F7F7: standard disclaimer, then EHL 32px below
+
+  Deliberate deviations, flagged in the PR:
+    - list icons are drawn at 40px (house rule: Figma 32 -> 40).
+    - the outlined CTA button keeps the bar's red fill behind its white border, as in the
+      other red CTA bars (Gmail dark mode keeps the border/text pure white).
+
+  IMAGES: all hosted on framerusercontent.com at 2x - hero 752x321 / 302x200 and the four
+  list icons (80x80 on #F7F7F7, drawn 40x40; credit card and hand-with-coins reused from
+  Refi Eligible Nurture / Fast Funding). Logo, Trustpilot stars, white check and EHL reuse
+  assets already hosted in this repo.
+-->
+
+<!--[if mso]>
+<noscript><xml>
+  <o:OfficeDocumentSettings>
+    <o:PixelsPerInch>96</o:PixelsPerInch>
+    <o:AllowPNG/>
+  </o:OfficeDocumentSettings>
+</xml></noscript>
+<style>
+  table, td, div, h1, h2, h3, p, a, span { font-family: Arial, sans-serif !important; }
+  .fine, .fine p, .fine a, .fine span { font-family: 'Arial Narrow', Arial, sans-serif !important; }
+</style>
+<![endif]-->
+
+<!--[if mso]>
+<style type="text/css">
+  v\:textbox, o\:smarttagtype { display:none !important; }
+  a:link, span.msoIns, span.msoDel { text-decoration:none !important; }
+</style>
+<![endif]-->
+
+<style type="text/css">
+  @font-face { font-family:'WNTL Text';    src:url('https://www.rocketmortgage.com/nsassets/fonts/wntl/WNTL_Text_Web_Regular.woff2')     format('woff2'); font-weight:400; font-style:normal; }
+  @font-face { font-family:'WNTL Text';    src:url('https://www.rocketmortgage.com/nsassets/fonts/wntl/WNTL_Text_Web_Medium.woff2')      format('woff2'); font-weight:500; font-style:normal; }
+
+  html, body { margin:0 !important; padding:0 !important; height:100% !important; width:100% !important; }
+  * { -ms-text-size-adjust:100%; -webkit-text-size-adjust:100%; }
+  table, td { mso-table-lspace:0pt !important; mso-table-rspace:0pt !important; border-collapse:collapse !important; }
+  img { -ms-interpolation-mode:bicubic; border:0; height:auto; line-height:100%; outline:none; text-decoration:none; }
+  a { text-decoration:none; }
+  u + #body a, #MessageViewBody a { color:inherit; text-decoration:none; font-size:inherit; font-family:inherit; font-weight:inherit; line-height:inherit; }
+
+  @media screen and (max-width:820px) {
+    .wrap { width:100% !important; max-width:100% !important; }
+  }
+
+  @media screen and (max-width:640px) {
+    .stack        { width:100% !important; display:block !important; max-width:100% !important; box-sizing:border-box !important; }
+    .gutter       { padding-left:24px !important; padding-right:24px !important; box-sizing:border-box !important; }
+    .btn-full a   { display:block !important; width:auto !important; text-align:center !important; }
+    .btn-full table { width:100% !important; }
+    /* mobile header from the Figma MOBILE frame: 24px gutters, stacked 102x32 logo */
+    .vo-d         { display:none !important; }
+    .vo-m         { display:inline !important; max-height:none !important; overflow:visible !important; }
+    .head-logo    { padding:29px 0 !important; }
+    .logo-d       { display:none !important; max-height:0 !important; overflow:hidden !important; }
+    .logo-m       { display:block !important; max-height:none !important; overflow:visible !important; }
+    /* mobile type comes from the Figma MOBILE frame */
+    .h-hero       { font-size:32px !important; line-height:35px !important; margin-bottom:10px !important; }
+    .sub-hero     { font-size:20px !important; line-height:22px !important; width:100% !important; padding-right:0 !important; padding-bottom:24px !important; }
+    .hero-gap     { padding-top:24px !important; }
+    .hero-d       { display:none !important; max-height:0 !important; overflow:hidden !important; }
+    .hero-m       { display:block !important; max-height:none !important; overflow:visible !important; width:100% !important; height:auto !important; }
+    .card-pad     { padding:32px !important; }
+    .h-list       { margin-bottom:24px !important; }
+    .rev-pad      { padding:16px 32px !important; }
+    .tp-stars     { width:86px !important; height:16px !important; }
+    /* red CTA on mobile: 20/32 padding, title / full-width button / check line */
+    .cta-pad      { padding:20px 32px !important; }
+    .cta-col      { padding-right:0 !important; }
+    .h-cta        { padding-bottom:20px !important; }
+    .d-only       { display:none !important; max-height:0 !important; overflow:hidden !important; mso-hide:all !important; }
+    .m-only       { display:block !important; max-height:none !important; overflow:visible !important; padding-top:12px !important; }
+    .foot-pad     { padding-left:20px !important; padding-right:20px !important; }
+    .foot-top     { padding-top:32px !important; }
+    .foot-bot     { padding-bottom:32px !important; }
+  }
+</style>
+</head>
+
+<body id="body" style="margin:0; padding:0; width:100%; background-color:#F5F5F5;">
+
+<!-- PREHEADER -->
+<div style="display:none; font-size:1px; line-height:1px; max-height:0; max-width:0; opacity:0; overflow:hidden; mso-hide:all; font-family:Arial,sans-serif; color:#FFFFFF !important;background-color: none !important;">
+  See why Rocket Loans is rated 4.9/5 on Trustpilot.
+  &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847; &#8203;&#847;
+</div>
+
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#F5F5F5" style="background-color:#F5F5F5;">
+<tr>
+<td align="center" style="padding:0;">
+
+  <!--[if mso]><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" width="800"><tr><td><![endif]-->
+
+  <!-- width=100% + inline max-width keeps the shell fluid even if a client drops the <style> block -->
+  <table role="presentation" class="wrap" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#FFFFFF" style="width:100%; max-width:800px; margin:0 auto; background-color:#FFFFFF;">
+
+    <!-- ========================================================
+         HEADER - 24px gutters on both viewports in this frame
+         ======================================================== -->
+    <tr>
+      <td class="gutter" style="padding:0 24px; height:90px; border-bottom:1px solid #EBEBEB;">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+          <tr>
+            <td class="head-logo" align="left" valign="middle" style="padding:33px 0;">
+              <a target="_blank" href="https://www.rocketloans.com/" style="text-decoration:none; border:0;"><img src="https://framerusercontent.com/images/tu166SmwTWTOOIe92b9naywA4.png?width=456&height=48" width="228" height="24" alt="Rocket Loans" class="logo-d" style="display:block; width:228px; height:24px; border:0;"></a>
+              <!-- mobile uses the stacked logo, 102x32 in Figma -->
+              <!--[if !mso]><!-- -->
+              <a target="_blank" href="https://www.rocketloans.com/" style="text-decoration:none; border:0;"><img src="https://framerusercontent.com/images/f5z7Va2SUwiUtrTRTOQVabKLzKo.png?width=205&height=64" width="102" height="32" alt="Rocket Loans" class="logo-m" style="display:none; max-height:0; overflow:hidden; mso-hide:all; width:102px; height:32px; border:0;"></a>
+              <!--<![endif]-->
+            </td>
+            <td align="right" valign="middle" style="font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:12px; line-height:16px; color:#707070;">
+              <a target="_blank" class="vo-d" href="https://www.rocketloans.com/" style="color:#707070; font-weight:500; text-decoration:underline;">View online</a>
+              <!-- mobile frame reads "View Online" -->
+              <!--[if !mso]><!-- -->
+              <a target="_blank" class="vo-m" href="https://www.rocketloans.com/" style="display:none; max-height:0; overflow:hidden; mso-hide:all; color:#707070; font-weight:500; text-decoration:underline;">View Online</a>
+              <!--<![endif]-->
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- ========================================================
+         HERO - headline, then subtitle beside the red CTA (stacks on mobile)
+         ======================================================== -->
+    <tr>
+      <td class="gutter" style="padding:24px 24px 0 24px;">
+        <p class="h-hero" style="margin:0 0 16px 0; font-family:'WNTL Display','WNTL Text',Arial,Helvetica,sans-serif; font-size:56px; line-height:62px; font-weight:600; color:#050505; mso-line-height-rule:exactly;">Your next goal is within <br class="d-only">reach</p>
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+          <tr>
+            <td class="stack sub-hero" valign="middle" style="padding-right:24px; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:24px; line-height:26px; font-weight:500; color:#050505; mso-line-height-rule:exactly;">You&rsquo;ve got momentum &ndash; let&rsquo;s keep it going.</td>
+            <td class="stack btn-full" valign="middle" align="right" width="221" style="width:221px; white-space:nowrap;">
+              <!--[if mso]>
+              <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://personal.rocketloans.com/apply" style="height:51px; v-text-anchor:middle; width:221px;" arcsize="50%" stroke="f" fillcolor="#DE3341">
+                <w:anchorlock/>
+                <center style="color:#FFFFFF; font-family:Arial,sans-serif; font-size:16px; font-weight:500;">Continue my application</center>
+              </v:roundrect>
+              <![endif]-->
+              <!--[if !mso]><!-- -->
+              <table role="presentation" align="right" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate !important;"><tr><td align="center" bgcolor="#DE3341" style="background-color:#DE3341; border-radius:100px; padding:13px 20px; white-space:nowrap; mso-padding-alt:0;"><a target="_blank" href="https://personal.rocketloans.com/apply" style="color:#FFFFFF; display:inline-block; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:16px; font-weight:500; line-height:25px; text-align:center; text-decoration:none; white-space:nowrap; -webkit-text-size-adjust:none;">Continue my application</a></td></tr></table>
+              <!--<![endif]-->
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- HERO IMAGE - radius 8 desktop, 12 mobile -->
+    <tr>
+      <td class="gutter hero-gap" style="padding:32px 24px 0 24px;">
+        <!-- HERO, DESKTOP crop (752x321) - hosted asset -->
+        <img class="hero-d" src="https://framerusercontent.com/images/y6MGqhNZKdzoSd1U2HmiHY8bujI.png?width=1504&height=642" width="752" height="321" alt="" style="display:block; width:100%; max-width:752px; height:auto; border:0; border-radius:8px;">
+        <!-- HERO, MOBILE crop (302x200) - hosted asset.
+             Wrapped so Outlook (desktop) never shows it. -->
+        <!--[if !mso]><!-- -->
+        <img class="hero-m" src="https://framerusercontent.com/images/GJkF0hUWELHYEJD4SFRxlj0EkY.png?width=604&height=400" width="302" height="200" alt="" style="display:none; max-height:0; overflow:hidden; mso-hide:all; width:100%; max-width:100%; height:auto; border:0; border-radius:12px;">
+        <!--<![endif]-->
+      </td>
+    </tr>
+
+    <!-- ========================================================
+         BODY COPY - 16/24
+         ======================================================== -->
+    <tr>
+      <td class="gutter" style="padding:24px 24px 0 24px; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:16px; line-height:24px; color:#111111; mso-line-height-rule:exactly;">
+        <p style="margin:0 0 24px 0;">{FNAME},</p>
+        <p style="margin:0;">You&rsquo;re almost there &ndash; just a few more steps to move forward with your application and secure the funds you need.</p>
+      </td>
+    </tr>
+
+    <!-- ========================================================
+         LIST CARD - heading, four icon rows
+         Every cell inside is painted #F7F7F7: an unpainted spacer cell would render
+         WHITE on the card in Outlook, because Word does not inherit background-color
+         into nested tables.
+         ======================================================== -->
+    <tr>
+      <td class="gutter" style="padding:24px 24px 0 24px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#F7F7F7" style="background-color:#F7F7F7; border-radius:8px;">
+          <tr>
+            <!-- full-bleed cell: NO background here or the 8px radius is painted over -->
+            <td class="card-pad" style="padding:32px 40px;">
+              <p class="h-list" style="margin:0 0 32px 0; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:24px; line-height:31px; font-weight:500; color:#111111; mso-line-height-rule:exactly;">Move forward with confidence</p>
+
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#F7F7F7" style="background-color:#F7F7F7;">
+                <tr>
+                  <td valign="middle" width="40" bgcolor="#F7F7F7" style="width:40px; background-color:#F7F7F7; padding-bottom:16px;">
+                    <!-- list icon 1 (credit_card), 40x40 - same hosted icon as Refi Eligible Nurture Q1 / Q4 -->
+                    <img src="https://framerusercontent.com/images/FJ9qf6eqkwXGyQ4Ms3CUtBsJFl0.png?width=80&height=80" width="40" height="40" alt="" style="display:block; border:0; width:40px; height:40px;">
+                  </td>
+                  <td valign="middle" bgcolor="#F7F7F7" style="background-color:#F7F7F7; padding-left:16px; padding-bottom:16px; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:16px; line-height:21px; font-weight:500; color:#111111; mso-line-height-rule:exactly;">Pay down credit card debt</td>
+                </tr>
+                <tr>
+                  <td valign="middle" width="40" bgcolor="#F7F7F7" style="width:40px; background-color:#F7F7F7; padding-bottom:16px;">
+                    <!-- list icon 2 (home improvement, hammer + wrench), 40x40 on #F7F7F7 - hosted asset -->
+                    <img src="https://framerusercontent.com/images/HmQQnUYVTtOafWdi6Grb8XDhs.png?width=80&height=80" width="40" height="40" alt="" style="display:block; border:0; width:40px; height:40px;">
+                  </td>
+                  <td valign="middle" bgcolor="#F7F7F7" style="background-color:#F7F7F7; padding-left:16px; padding-bottom:16px; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:16px; line-height:21px; font-weight:500; color:#111111; mso-line-height-rule:exactly;">Finish a home improvement project</td>
+                </tr>
+                <tr>
+                  <td valign="middle" width="40" bgcolor="#F7F7F7" style="width:40px; background-color:#F7F7F7; padding-bottom:16px;">
+                    <!-- list icon 3 (savings, piggy bank), 40x40 on #F7F7F7 - hosted asset -->
+                    <img src="https://framerusercontent.com/images/lP68ljio5tpfVu2fBYAS5Lp1g.png?width=80&height=80" width="40" height="40" alt="" style="display:block; border:0; width:40px; height:40px;">
+                  </td>
+                  <td valign="middle" bgcolor="#F7F7F7" style="background-color:#F7F7F7; padding-left:16px; padding-bottom:16px; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:16px; line-height:21px; font-weight:500; color:#111111; mso-line-height-rule:exactly;">Cover unexpected expenses</td>
+                </tr>
+                <tr>
+                  <td valign="middle" width="40" bgcolor="#F7F7F7" style="width:40px; background-color:#F7F7F7;">
+                    <!-- list icon 4 (hand with money), 40x40 - same hosted icon as Fast Funding list icon 3 -->
+                    <img src="https://framerusercontent.com/images/bXiNqFOVyedplvzun8yRJVAdBI.png?width=80&height=80" width="40" height="40" alt="" style="display:block; border:0; width:40px; height:40px;">
+                  </td>
+                  <td valign="middle" bgcolor="#F7F7F7" style="background-color:#F7F7F7; padding-left:16px; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:16px; line-height:21px; font-weight:500; color:#111111; mso-line-height-rule:exactly;">Finance a major purchase</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- desktop only: 1px #E9E9E9 divider, 24px above and below -->
+    <tr>
+      <td class="gutter d-only" style="padding:24px 24px 0 24px;">
+        <div style="border-top:1px solid #E9E9E9; font-size:0; line-height:0; height:0;">&nbsp;</div>
+      </td>
+    </tr>
+
+    <!-- ========================================================
+         REVIEW - on white; Trustpilot widget under the author
+         ======================================================== -->
+    <tr>
+      <td class="gutter" style="padding:24px 24px 0 24px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+          <tr>
+            <td class="rev-pad" style="padding:16px 40px;">
+              <p style="margin:0 0 8px 0; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:16px; line-height:21px; color:#111111; mso-line-height-rule:exactly;">&ldquo;Got approved fast, scored a great rate, and the monthly payments actually fit my budget. Plus, the money hit my account in less than an hour.&rdquo;</p>
+              <p style="margin:0; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:16px; line-height:21px; font-weight:500; color:#111111; mso-line-height-rule:exactly;">&ndash; Christine</p>
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="padding-top:16px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td valign="middle" style="padding-right:8px;"><img class="tp-stars" src="https://framerusercontent.com/images/HHQSQpVV1UeS7YOY4yq7vdEOXA.png?width=173&height=32" width="101" height="19" alt="&#9733;&#9733;&#9733;&#9733;&#9733;" style="display:block; border:0; width:101px; height:auto;"></td>
+                        <td valign="middle" style="padding-right:4px; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:13px; line-height:29px; font-weight:700; color:#000000; mso-line-height-rule:exactly;">4.9</td>
+                        <td valign="middle" style="padding-right:4px;"><img src="https://framerusercontent.com/images/ZtddCs9cnBnTfowbk7yeyhLg.png?width=31&height=30" width="15" height="15" alt="&#9733;" style="display:block; border:0; width:15px; height:auto;"></td>
+                        <td valign="middle" style="font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:13px; line-height:29px; font-weight:700; color:#000000; mso-line-height-rule:exactly;">Trustpilot</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- ========================================================
+         RED CTA BAR - title + check line left / outlined button right; stacks on mobile
+         Every cell is painted #DE3341: an unpainted spacer cell would render WHITE on the
+         bar in Outlook, because Word does not inherit background-color into nested tables.
+         ======================================================== -->
+    <tr>
+      <td class="gutter" style="padding:24px 24px 24px 24px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#DE3341" style="background-color:#DE3341; border-radius:12px;">
+          <tr>
+            <!-- full-bleed cell: NO background here or the 12px radius is painted over -->
+            <td class="cta-pad" style="padding:32px 40px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#DE3341" style="background-color:#DE3341;">
+                <tr>
+                  <td class="stack cta-col" valign="top" bgcolor="#DE3341" style="background-color:#DE3341; padding-right:40px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#DE3341" style="background-color:#DE3341;">
+                      <tr>
+                        <td class="h-cta" bgcolor="#DE3341" style="background-color:#DE3341; padding-bottom:8px; font-family:'WNTL Display','WNTL Text',Arial,Helvetica,sans-serif; font-size:28px; line-height:31px; font-weight:600; color:#FFFFFF; mso-line-height-rule:exactly;">Explore offers risk-free</td>
+                      </tr>
+                      <!-- desktop: check line under the title, in the left column -->
+                      <tr>
+                        <td class="d-only" bgcolor="#DE3341" style="background-color:#DE3341;">
+                          <table role="presentation" cellpadding="0" cellspacing="0" border="0" bgcolor="#DE3341" style="background-color:#DE3341;">
+                            <tr>
+                              <td valign="middle" width="12" bgcolor="#DE3341" style="width:12px; background-color:#DE3341; padding-right:8px;">
+                                <img src="https://framerusercontent.com/images/Ge2nzYAhbm5PZQQCScKpFAug0.png?width=36&height=36" width="12" height="12" alt="" style="display:block; border:0; width:12px; height:12px;">
+                              </td>
+                              <td valign="middle" bgcolor="#DE3341" style="background-color:#DE3341; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:12px; line-height:16px; font-weight:500; color:#FFFFFF; mso-line-height-rule:exactly;">Checking won&rsquo;t impact your credit score</td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td class="stack btn-full" valign="top" align="right" width="221" bgcolor="#DE3341" style="width:221px; background-color:#DE3341; white-space:nowrap;">
+                    <!--[if mso]>
+                    <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://personal.rocketloans.com/apply" style="height:51px; v-text-anchor:middle; width:221px;" arcsize="50%" strokecolor="#FFFFFF" strokeweight="1.5px" filled="f">
+                      <w:anchorlock/>
+                      <center style="color:#FFFFFF; font-family:Arial,sans-serif; font-size:16px; font-weight:500;">Continue my application</center>
+                    </v:roundrect>
+                    <![endif]-->
+                    <!--[if !mso]><!-- -->
+                    <!-- background matches the bar so Gmail dark mode keeps the border/text pure white -->
+                    <table role="presentation" align="right" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate !important;"><tr><td align="center" bgcolor="#DE3341" style="background-color:#DE3341; border-radius:100px; border:1.5px solid #FFFFFF; padding:12px 20px; white-space:nowrap; mso-padding-alt:0;"><a target="_blank" href="https://personal.rocketloans.com/apply" style="color:#FFFFFF; display:inline-block; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:16px; font-weight:500; line-height:24px; text-align:center; text-decoration:none; white-space:nowrap; -webkit-text-size-adjust:none;">Continue my application</a></td></tr></table>
+                    <!--<![endif]-->
+                  </td>
+                </tr>
+                <!-- mobile: the check line moves under the full-width button, centred; the check is top-aligned to the first line if the text wraps -->
+                <!--[if !mso]><!-- -->
+                <tr>
+                  <td class="m-only" colspan="2" align="center" bgcolor="#DE3341" style="display:none; max-height:0; overflow:hidden; mso-hide:all; background-color:#DE3341;">
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#DE3341" style="margin:0 auto; background-color:#DE3341;">
+                      <tr>
+                        <td valign="top" width="12" bgcolor="#DE3341" style="width:12px; background-color:#DE3341; padding-right:8px; padding-top:2px; vertical-align:top;">
+                          <img src="https://framerusercontent.com/images/Ge2nzYAhbm5PZQQCScKpFAug0.png?width=36&height=36" width="12" height="12" alt="" style="display:block; border:0; width:12px; height:12px;">
+                        </td>
+                        <td valign="top" bgcolor="#DE3341" style="background-color:#DE3341; vertical-align:top; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:12px; line-height:16px; font-weight:500; color:#FFFFFF; mso-line-height-rule:exactly;">Checking won&rsquo;t impact your credit score</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!--<![endif]-->
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- ========================================================
+         FOOTER - disclaimer, then EHL 32px below (per the Figma footer component)
+         ======================================================== -->
+    <tr>
+      <td class="gutter foot-pad foot-top fine" bgcolor="#F7F7F7" style="background-color:#F7F7F7; padding:40px 32px 0 32px; font-family:'WNTL Text Condensed','Arial Narrow',Arial,Helvetica,sans-serif; font-size:10px; line-height:15px; letter-spacing:0.2px; color:#111111; mso-line-height-rule:exactly;">
+
+        <p style="margin:0 0 15px 0; font-family:'WNTL Text Condensed','Arial Narrow',Arial,Helvetica,sans-serif; font-size:10px; line-height:15px; letter-spacing:0.2px; color:#111111;">All personal loans are made by Cross River Bank, a New Jersey state chartered commercial bank, Member FDIC, Equal Housing Lender. All loans are unsecured, fully amortizing personal loans. Eligibility for a loan is not guaranteed. This is not a deposit product. Please refer to our <a target="_blank" href="https://www.rocketloans.com/disclosures-and-licenses" style="color:#111111; text-decoration:underline;">Disclosures and Licenses</a> page for state-required disclosures, licenses, and lending restrictions.</p>
+
+        <p style="margin:0 0 15px 0; font-family:'WNTL Text Condensed','Arial Narrow',Arial,Helvetica,sans-serif; font-size:10px; line-height:15px; letter-spacing:0.2px; color:#111111;">Borrower must be a U.S. citizen or permanent U.S. resident alien at least 18 years of age. All loan applications are subject to credit review and approval. Offered loan terms depend upon your credit profile, requested amount, requested loan term, credit usage, credit history and other factors. Not all borrowers receive the lowest interest rate. To qualify for the lowest rate, you must have excellent credit, meet certain conditions, and select autopay. Rates and Terms are subject to change at any time without notice.</p>
+
+        <p style="margin:0 0 15px 0; font-family:'WNTL Text Condensed','Arial Narrow',Arial,Helvetica,sans-serif; font-size:10px; line-height:15px; letter-spacing:0.2px; color:#111111;">Please refer to our <a target="_blank" href="https://www.rocketloans.com/app#/terms-of-service" style="color:#111111; text-decoration:underline;">Terms of Use</a> and please refer to <a target="_blank" href="https://static.rocketloans.com/disclosures/our-privacy-notice.pdf" style="color:#111111; text-decoration:underline;">Rocket Loans&rsquo; Privacy Notice</a> and <a target="_blank" href="https://static.rocketloans.com/disclosures/bank-privacy-notice.pdf" style="color:#111111; text-decoration:underline;">CrossRiver&rsquo;s Privacy Notice</a> to learn more about what we do with your personal information.</p>
+
+        <p style="margin:0 0 15px 0; font-family:'WNTL Text Condensed','Arial Narrow',Arial,Helvetica,sans-serif; font-size:10px; line-height:15px; letter-spacing:0.2px; color:#111111;">Clients featured in imagery are clients of the Rocket family of companies and may not be clients of Rocket Loans.</p>
+
+        <p style="margin:0 0 15px 0; font-family:'WNTL Text Condensed','Arial Narrow',Arial,Helvetica,sans-serif; font-size:10px; line-height:15px; letter-spacing:0.2px; color:#111111;">To no longer receive emails from Rocket Loans, <a target="_blank" href="https://www.rocketloans.com/app?j=232859&amp;sfmc_sub=198761599&amp;l=18_HTML&amp;u=2125569&amp;mid=100017476&amp;jb=1#/unsubscribe" style="color:#111111; text-decoration:underline;">unsubscribe here</a>.</p>
+
+        <p style="margin:0; font-family:'WNTL Text Condensed','Arial Narrow',Arial,Helvetica,sans-serif; font-size:10px; line-height:15px; letter-spacing:0.2px; color:#111111;">Rocket Loans | 1050 Woodward Ave., Detroit, MI 48226</p>
+
+      </td>
+    </tr>
+
+    <!-- EHL -->
+    <tr>
+      <td class="gutter foot-pad foot-bot" bgcolor="#F7F7F7" style="background-color:#F7F7F7; padding:32px 32px 40px 32px;">
+        <img src="https://framerusercontent.com/images/Je05IYQq7H9Lpu6KkOOuHfD0JRM.png?width=154&amp;height=138" width="62" height="62" alt="Equal Housing Lender" style="display:block; border:0;">
+      </td>
+    </tr>
+
+  </table>
+
+  <!--[if mso]></td></tr></table><![endif]-->
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>
