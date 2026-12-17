@@ -76,6 +76,8 @@
     .inv-img      { padding:0 0 16px 0 !important; }
     .inv-copy     { padding:0 0 16px 0 !important; }
     .r12          { border-radius:12px !important; }
+    .opt-pad      { padding:16px 32px !important; }
+    .notice-pad   { padding:16px 33px !important; }
     .env-m        { display:block !important; max-height:none !important; overflow:visible !important; margin:9px 0 !important; }
     .ehl          { width:52px !important; height:52px !important; }
   }
@@ -348,8 +350,9 @@
       <td class="gutter m25" style="padding:24px 24px 24px 24px;">
         <table class="r12" role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border:1px solid #E9E9E9; border-collapse:separate !important; border-radius:8px;">
           <tr>
-            <td style="padding:16px 32px; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:14px; line-height:18px; color:#050505; mso-line-height-rule:exactly;">
-              You can choose to stop receiving &ldquo;prescreened&rdquo; offers of credit from this and other companies by calling toll-free at 1-888-567-8688. See <strong style="font-weight:600; text-decoration:underline;">PRESCREEN &amp; OPT-OUT NOTICE</strong> below for more information about prescreened offers.
+            <!-- 31px sides on desktop: the 1px border sits inside the 752px box in Figma, so this keeps the text 688px wide and the line breaks match -->
+            <td class="opt-pad" style="padding:16px 31px; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:14px; line-height:18px; color:#050505; mso-line-height-rule:exactly;">
+              You can choose to stop receiving &ldquo;prescreened&rdquo; offers of credit from this and other companies by calling toll-free at <span style="white-space:nowrap;">1-888-567-8688.</span> See <strong style="font-weight:600; text-decoration:underline;">PRESCREEN &amp; OPT-OUT NOTICE</strong> below for more information about prescreened offers.
             </td>
           </tr>
         </table>
@@ -363,8 +366,9 @@
       <td class="gutter" bgcolor="#F7F7F7" style="background-color:#F7F7F7; padding:32px 24px 20px 24px;">
         <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#E9E9E9" style="background-color:#E9E9E9; border-radius:8px;">
           <tr>
-            <td style="padding:16px 32px; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:16px; line-height:21px; color:#050505; mso-line-height-rule:exactly;">
-              <strong style="font-weight:600; text-decoration:underline;">PRESCREEN &amp; OPT-OUT NOTICE:</strong> This &ldquo;prescreened&rdquo; offer of credit is based on information in your credit report indicating that you meet certain criteria. This offer is not guaranteed if you do not meet our criteria. If you do not want to receive prescreened offers of credit from this and other companies, call the consumer reporting agencies toll-free at 1-888-5OPTOUT (1-888-567-8688), write: Equifax Options, P.O. Box 740123, Atlanta, GA 30374-0123; Transunion, Opt Out Request, P.O. Box 505, Woodlyn, PA 19094-0505; Experian Consumer Opt Out, P.O. Box 919, Allen, TX 75013, or visit www.optoutprescreen.com.
+            <!-- mobile sides 33px: the Figma mobile notice is 300px wide inside the 302px column, so the text stays 236px and wraps like Figma -->
+            <td class="notice-pad" style="padding:16px 32px; font-family:'WNTL Text',Arial,Helvetica,sans-serif; font-size:16px; line-height:21px; color:#050505; mso-line-height-rule:exactly;">
+              <strong style="font-weight:600; text-decoration:underline;">PRESCREEN &amp; OPT-OUT NOTICE:</strong> This &ldquo;prescreened&rdquo; offer of credit is based on information in your credit report indicating that you meet certain criteria. This offer is not guaranteed if you do not meet our criteria. If you do not want to receive prescreened offers of credit from this and other companies, call the consumer reporting agencies toll-free at <span style="white-space:nowrap;">1-888-5OPTOUT</span> <span style="white-space:nowrap;">(1-888-567-8688),</span> write: Equifax Options, P.O. Box 740123, Atlanta, GA <span style="white-space:nowrap;">30374-0123;</span> Transunion, Opt Out Request, P.O. Box 505, Woodlyn, PA <span style="white-space:nowrap;">19094-0505;</span> Experian Consumer Opt Out, P.O. Box 919, Allen, TX 75013, or visit www.optoutprescreen.com.
             </td>
           </tr>
         </table>
